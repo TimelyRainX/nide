@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "shrimp-task-manager": {
+      "command": "node",
+      "args": ["/Users/zhaoxuan/Desktop/WareHouse/task-manager/dist/index.js"],
+      "env": {
+        "DATA_DIR": "./.task-manager/xuan-zhao",
+        "ENABLE_WORKSPACE": "false",
+        "ENABLE_GUI": "false",
+        "TEMPLATES_USE": "zh"
+      }
+    },
+    "shadcn": {
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    },
+    "jira": {
+      "command": "node",
+      "args": ["/Users/zhaoxuan/Desktop/WareHouse/jira-mcp/index.js"],
+      "env": {
+        "JIRA_INSTANCE_URL": "https://jira.logisticsteam.com",
+        "JIRA_USER_EMAIL": "xuanzhao",
+        "JIRA_USER_PASSWORD": "123456"
+      }
+    }
+  }
+}

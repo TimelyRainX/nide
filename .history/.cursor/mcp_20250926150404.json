@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "shrimp-task-manager": {
+      "command": "node",
+      "args": ["/Users/zhaoxuan/Desktop/WareHouse/task-manager/dist/index.js"],
+      "env": {
+        "DATA_DIR": "./.task-manager/xuan-zhao",
+        "ENABLE_WORKSPACE": "false",
+        "ENABLE_GUI": "false",
+        "TEMPLATES_USE": "zh"
+      }
+    }
+  }
+}
